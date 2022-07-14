@@ -1,8 +1,32 @@
-## Initial Installation Sketches
-
 ## Learning to Draw
 
+![](https://www.hfk-bremen.de/sites/default/files/imagecache/content_full/media/20220426-learning-to-draw.jpg)
+
 In the first exhibition format, I attempted to stage the ceramic pieces into creating an imagined space of ruin inside the wooden box. The presence of the software together with the installation was really uncertain still. The audio design was very preliminary, utilizing a standard reverb filter from OBS itself processing the audio data interpreted from the Computer Vision software.
+
+## Master Project Exhibition @ Dauerwelle
+
+![](https://www.hfk-bremen.de/en/sites/default/files/imagecache/content_full/media/display22-poster_kleiner.jpg)
+
+![](/website/P1022200_v2.JPG)
+
+![](/images/P1022195.JPG)
+
+![](/images/P1022350.JPG)
+
+![](/images/P1022281.JPG)
+
+![](/images/P1022314.JPG)
+
+![](/images/P1022308.JPG)
+
+## Learning to Draw @ Galerie Flut
+
+![](/images/P1066583.JPG)
+
+![](/images/P1066768.JPG)
+
+![](/images/P1066889.JPG)
 
 ## Master Project Exhibition 2022
 
