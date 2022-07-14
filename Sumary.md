@@ -44,12 +44,14 @@ The data stored in the ceramic pieces consists of voice recordings extracted fro
 
 ## Open Source Software:
 
+- [Documentation Wiki](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki)
 - Processing/Arduino Code for the Hochscultage software version [mneunomne/archeReaderController](https://github.com/mneunomne/archeReaderController)
 - Python/OpenCV Code for the software used in Master Project Exhibition [mneunomne/fiducial_marker](https://github.com/mneunomne/fiducial_marker)
 - Browser display software for the Master Project Exhibition [mneunomne/archeology](https://github.com/mneunomne/archeology)
 - Fork from the YOLOv5 library to work on the abandoned OCR part of the project [mneunomne/YOLOv5](https://github.com/mneunomne/yolov5)
 - [Pandemic Archive of Voices](https://github.com/mneunomne/pandemic-archive-of-voices-DB)
 - [Python Audio Conversion Process](https://mneunomne.github.io/ArcheWriting/ArcheWriting.html)
+
 
 ## Credits:
 
