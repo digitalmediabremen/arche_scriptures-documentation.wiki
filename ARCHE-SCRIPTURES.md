@@ -1,6 +1,6 @@
 ## __ARCHE-SCRIPTURES__
 
-![](/images/arche-scriptures_big.gif)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/arche-scriptures_big.gif)
 
 __ARCHE-SCRIPTURES__ revolves around understanding ceramics as a possible medium to store digital information. It _"emerges from an impossibility, from the ambivalence between two disparate realms: archaism and future"_ - it proposes an archaic digital medium, a paradox of fragility and permanence, which seeks to _"resignify the assumed linearity between past and future, deconstruct the idea of vertical time, history and technology"_.
 
