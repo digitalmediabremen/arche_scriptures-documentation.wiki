@@ -14,19 +14,19 @@ In the first exhibition format, I attempted to stage the ceramic pieces into cre
 
 ![](/images/P1022350.JPG)
 
-![](/images/P1022281.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022281.JPG)
 
-![](/images/P1022314.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022314.JPG)
 
-![](/images/P1022308.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022308.JPG)
 
 ## Learning to Draw @ Galerie Flut
 
-![](/images/P1066583.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066583.JPG)
 
-![](/images/P1066768.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066768.JPG)
 
-![](/images/P1066889.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066889.JPG)
 
 ## Master Project Exhibition 2022
 
