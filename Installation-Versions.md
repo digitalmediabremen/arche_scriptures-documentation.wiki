@@ -8,11 +8,11 @@ In the first exhibition format, I attempted to stage the ceramic pieces into cre
 
 ![](https://www.hfk-bremen.de/en/sites/default/files/imagecache/content_full/media/display22-poster_kleiner.jpg)
 
-![](/website/P1022200_v2.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/P1022200_v2.JPG)
 
-![](/images/P1022195.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022195.JPG)
 
-![](/images/P1022350.JPG)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022350.JPG)
 
 ![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022281.JPG)
 
