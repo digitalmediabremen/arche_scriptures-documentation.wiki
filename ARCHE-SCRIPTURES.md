@@ -6,10 +6,10 @@ During the [Hochschultage 2022](https://www.hfk-bremen.de/hochschultage2022), __
 
 The data stored in the ceramic pieces consists of voice recordings extracted from the [Pandemic Archive of Voices](http://pandemic-archive-of-voices.herokuapp.com/). In the headphones one can listen to the software attempting to read back the engraved information. The surviving piece being decrypted by the machine has engraved the sound of the word _“dalijna”_, meaning _“distance”_.
 
-![](/images/_MG_5399.png)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/_MG_5399.png)
 
-![](/images/_MG_5443.png)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/_MG_5443.png)
 
-![](/images/_MG_5410.png)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/_MG_5410.png)
 
-![](/images/_MG_5428.png)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/_MG_5428.png)
