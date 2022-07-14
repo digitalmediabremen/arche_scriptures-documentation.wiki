@@ -10,7 +10,7 @@
 
 ## __ARCHE-SCRIPTURES__
 
-![](/website/arche-scriptures_big.gif)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/arche-scriptures_big.gif)
 
 __ARCHE-SCRIPTURES__ revolves around understanding ceramics as a possible medium to store digital information. It _"emerges from an impossibility, from the ambivalence between two disparate realms: archaism and future"_ - it proposes an archaic digital medium, a paradox of fragility and permanence, which seeks to _"resignify the assumed linearity between past and future, deconstruct the idea of vertical time, history and technology"_[(BORGES, Fabi)](http://europia.org/cac6/CAC-Pdf/12-CAC6-16-Fabi_Malu_Ancestrofuturism.pdf).
 
@@ -18,23 +18,23 @@ During the [Hochschultage 2022](https://www.hfk-bremen.de/hochschultage2022), __
 
 The data stored in the ceramic pieces consists of voice recordings extracted from the [Pandemic Archive of Voices](http://pandemic-archive-of-voices.herokuapp.com/). In the headphones one can listen to the software attempting to read back the engraved information. The surviving piece being decrypted by the machine has engraved the sound of the word _“dalijna”_, meaning _“distance”_.
 
-![](/website/IMG_5323.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/IMG_5323.jpeg)
 
-![](/website/IMG_5277.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/IMG_5277.jpeg)
 
-![](/website/IMG_5298.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/IMG_5298.jpeg)
 
-![](/website/_MG_5365.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/_MG_5365.jpeg)
 
-![](/website/_MG_5399.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/_MG_5399.jpeg)
 
-![](/website/_MG_5443.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/_MG_5443.jpeg)
 
-![](/website/_MG_5410.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/_MG_5410.jpeg)
 
-![](/website/_MG_5428.jpeg)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/_MG_5428.jpeg)
 
-![](/website/arche-scriptures_Capture_big.gif)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/arche-scriptures_Capture_big.gif)
 
 ## References:
 
