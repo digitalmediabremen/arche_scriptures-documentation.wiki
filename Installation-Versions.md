@@ -4,9 +4,18 @@
 
 In the first exhibition format, I attempted to stage the ceramic pieces into creating an imagined space of ruin inside the wooden box. The presence of the software together with the installation was really uncertain still. The audio design was very preliminary, utilizing a standard reverb filter from OBS itself processing the audio data interpreted from the Computer Vision software.
 
-## Master Project Exhibition @ Dauerwelle
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066583.JPG)
+
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066768.JPG)
+
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066889.JPG)
+
+
+## Master Project Exhibition 2022
 
 ![](https://www.hfk-bremen.de/en/sites/default/files/imagecache/content_full/media/display22-poster_kleiner.jpg)
+
+In the second version of the installation, the software interface became more proiminent, as well as the data processing from the ceramic became more sofisticated, but the general setting remained the same in comparisson with the first version. 
 
 ![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/website/P1022200_v2.JPG)
 
@@ -19,18 +28,6 @@ In the first exhibition format, I attempted to stage the ceramic pieces into cre
 ![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022314.JPG)
 
 ![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1022308.JPG)
-
-## Learning to Draw @ Galerie Flut
-
-![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066583.JPG)
-
-![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066768.JPG)
-
-![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/P1066889.JPG)
-
-## Master Project Exhibition 2022
-
-In the second version of the installation, the software interface became more proiminent, as well as the data processing from the ceramic became more sofisticated, but the general setting remained the same in comparisson with the first version. 
 
 ## Hochschultage 2022
 
