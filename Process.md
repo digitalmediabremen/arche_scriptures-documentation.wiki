@@ -28,7 +28,7 @@ There are multiple ways in which this process can be greatly improved, certain a
 
 For cases in which the reading process needs to have a higher level of confidence, redundancy of data should be implemented, but that would require a much greater amount of space for the same amount of information.
 
-![](/images/Figure_8.png)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/Figure_8.png)
 
 _translation of the audio voices into a 2d grid for later to be converted to bits_
 
@@ -36,7 +36,7 @@ _translation of the audio voices into a 2d grid for later to be converted to bit
 
 To make the process of generating the sound image data more streamlined, I created this online tool which automatically converts the audio data to bits and exports it in .svg, which can be later directly used by the laser cutting software.
 
-![](/images/platten_gestaltung.png)
+![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/platten_gestaltung.png)
 
 ## Optical Character Recognition Attempts
 
