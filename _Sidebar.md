@@ -1,7 +1,7 @@
 # ARCHE-SCRIPTURES
 
 - [Home](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki)
-- [Sumary](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki/Sumary)
+- [Summary](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki/Summary)
 - [Archeological References](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki/Archeological-References)
   - [Oracle Bone Scripts](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki/Archeological-References#oracle-bone-scripts)
   - [Babilonian Scripts](https://github.com/digitalmediabremen/arche_scriptures-documentation/wiki/Archeological-References#babilonian-scripts)
