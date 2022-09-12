@@ -1,4 +1,4 @@
-## References
+
 
 ## Process
 
@@ -13,3 +13,5 @@ The process of creating the laser engraved slabs of ceramics:
 ## Results
 
 ![](https://github.com/digitalmediabremen/arche_scriptures-documentation/raw/main/images/placas_ceramica.png)
+
+## References
